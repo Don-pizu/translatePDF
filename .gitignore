@@ -1,0 +1,19 @@
+
+
+# node
+node_modules
+
+
+#ENV
+.env
+.env.test
+
+# MongoDB or binary folders
+mongodb-bin/
+mongodb-binaries/
+mongodb-data/
+*.pdb
+*.zip
+
+#pdf
+*.pdf
